@@ -1,0 +1,8 @@
+{
+  "name": "PustakaKu — Manajemen Perpustakaan Sekolah",
+  "description": "Aplikasi manajemen perpustakaan sekolah untuk mengelola katalog buku, anggota siswa dan guru, sirkulasi peminjaman dan pengembalian, cetak kartu anggota, laporan PDF/Excel, serta backup data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
